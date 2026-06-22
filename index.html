@@ -1,0 +1,109 @@
+<!DOCTYPE HTML>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI SOC Dashboard</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#0a0f1f;
+    color:#00ff88;
+    margin:0;
+    padding:0;
+}
+
+header{
+    background:#111827;
+    padding:20px;
+    text-align:center;
+    border-bottom:2px solid #00ff88;
+}
+
+.container{
+    padding:20px;
+}
+
+.card{
+    background:#111827;
+    border:1px solid #00ff88;
+    border-radius:10px;
+    padding:15px;
+    margin-bottom:15px;
+}
+
+button{
+    background:#00ff88;
+    color:#000;
+    border:none;
+    padding:10px 20px;
+    cursor:pointer;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+#log{
+    height:200px;
+    overflow:auto;
+    background:#000;
+    padding:10px;
+    border:1px solid #00ff88;
+}
+</style>
+
+<script>
+window.onload = function() {
+    alert("Γειά σας - Καλώς ήρθατε στο AI SOC Dashboard");
+};
+
+function runAIAnalysis() {
+    const log = document.getElementById("log");
+
+    const events = [
+        "AI Engine Started",
+        "Network Scan Complete",
+        "Threat Intelligence Updated",
+        "No Critical Threats Detected",
+        "Firewall Status: Active",
+        "Endpoint Monitoring: Online"
+    ];
+
+    let output = "";
+    events.forEach(event => {
+        output += "[AI SOC] " + event + "<br>";
+    });
+
+    log.innerHTML = output;
+}
+</script>
+</head>
+
+<body>
+
+<header>
+    <h1>AI SOC Dashboard</h1>
+    <p>JavaScript + HTML5 Security Monitoring Demo</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>AI Security Monitor</h2>
+        <p>Click the button to simulate AI security analysis.</p>
+        <button onclick="runAIAnalysis()">
+            Start AI Analysis
+        </button>
+    </div>
+
+    <div class="card">
+        <h2>Security Events</h2>
+        <div id="log">
+            Waiting for AI analysis...
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
